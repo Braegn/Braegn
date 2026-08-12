@@ -61,23 +61,30 @@ AI Infrastructure • Software Engineering
 <p>
 
 <a href="https://braegn.com">
-<img src="https://img.shields.io/badge/Website-050816?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/Website-050816?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
 
 <a href="https://github.com/braegn">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://huggingface.co/BraegnAI">
+<img src="https://img.shields.io/badge/Hugging%20Face-050816?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
 </a>
 
 <a href="https://linkedin.com">
-<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 
 <a href="https://x.com">
-<img src="https://img.shields.io/badge/X-050816?style=for-the-badge&logo=x"/>
+<img src="https://img.shields.io/badge/X-050816?style=for-the-badge&logo=x" alt="X"/>
 </a>
 
 </p>
 </div>
+
+<div align="center">
+
 
 <div align="center">
 
