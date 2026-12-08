@@ -11,26 +11,25 @@
 
 <td width="42%" align="center" valign="middle">
 
-<img src="Assets/braegn.png" width="400" alt="braegn"/>
+<img src="Assets/braegn.png" width="400" alt="Brægn"/>
 
 </td>
 
 <td width="58%" align="left" valign="middle">
 
+<pre>
+██████╗ ██████╗  █████╗ ███████╗ ██████╗ ███╗   ██╗
+██╔══██╗██╔══██╗██╔══██╗██╔════╝██╔════╝ ████╗  ██║
+██████╔╝██████╔╝███████║█████╗  ██║  ███╗██╔██╗ ██║
+██╔══██╗██╔══██╗██╔══██║██╔══╝  ██║   ██║██║╚██╗██║
+██████╔╝██║  ██║██║  ██║███████╗╚██████╔╝██║ ╚████║
+╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═══╝
+</pre>
 
-              ██████╗ ██████╗  █████╗ ███████╗ ██████╗ ███╗   ██╗
-              ██╔══██╗██╔══██╗██╔══██╗██╔════╝██╔════╝ ████╗  ██║
-              ██████╔╝██████╔╝███████║█████╗  ██║  ███╗██╔██╗ ██║
-              ██╔══██╗██╔══██╗██╔══██║██╔══╝  ██║   ██║██║╚██╗██║
-              ██████╔╝██║  ██║██║  ██║███████╗╚██████╔╝██║ ╚████║
-              ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═══╝
-
-<div align="center">
-  
-<h3>Intelligence Beyond Limits...</h3>
+<h3>Intelligence Beyond Limits</h3>
 
 <p>
-Research • Foundation Models
+Research • Foundation Models<br>
 AI Infrastructure • Software Engineering
 </p>
 
@@ -44,407 +43,147 @@ AI Infrastructure • Software Engineering
 <code>SHIP</code>
 </p>
 
-</div>
-
 </td>
 
 </tr>
 </table>
 
-</div>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=af6237&center=true&vCenter=true&width=900&lines=Building+Sovereign+Artificial+Intelligence;Creating+Foundation+Models;Developing+AI+Infrastructure;Engineering+the+Future" />
-
-<br><br>
-
-<div align="center">
 <p>
-
-<a href="https://braegn.com">
-<img src="https://img.shields.io/badge/Website-050816?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
+<a href="https://braegn.ai">
+<img src="https://img.shields.io/badge/WEBSITE-AF6237?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/braegn">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-AF6237?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
+&nbsp;
 <a href="https://huggingface.co/BraegnAI">
-<img src="https://img.shields.io/badge/Hugging%20Face-050816?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/HUGGING%20FACE-AF6237?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
 </a>
-
-<a href="https://linkedin.com">
-<img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+&nbsp;
+<a href="https://www.linkedin.com/company/braegn/">
+<img src="https://img.shields.io/badge/LINKEDIN-AF6237?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
-<a href="https://x.com">
-<img src="https://img.shields.io/badge/X-050816?style=for-the-badge&logo=x" alt="X"/>
+&nbsp;
+<a href="https://x.com/braegn">
+<img src="https://img.shields.io/badge/FOLLOW%20ON%20X-AF6237?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
-
 </p>
-</div>
-
-<div align="center">
-
-
-<div align="center">
-
-  <!-- Live Profile Views (Komarev) -->
-  <img src="https://komarev.com/ghpvc/?username=Braegn&style=for-the-badge&color=af6237&label=VISITORS" alt="Profile Views" />
-
-  <!-- Live Followers Count (Shields.io) -->
-  <img src="https://img.shields.io/github/followers/Braegn?style=for-the-badge&color=af6237&label=FOLLOWERS" alt="Followers" />
-
-<!-- Live Total Stars Count (All Repositories) -->
-  <img src="https://img.shields.io/github/stars/Braegn?affiliations=OWNER&style=for-the-badge&color=af6237&label=STARS" alt="Total Stars" />
-</div>
-
-<div align="center">
-  
-# Vision
-
-To build reliable, intelligent, and human-centered AI systems that advance productivity, research, ‎software development, and everyday problem solving through innovative artificial intelligence. 
-
-# About Brægn
-
-Brægn is an artificial intelligence research and engineering organization dedicated to building sovereign AI systems, foundation models, and developer infrastructure.
-
-Our mission is to create intelligent systems that combine deep reasoning, reliable software engineering, and scalable infrastructure to empower developers, researchers, startups, and enterprises.
 
 </div>
 
 ---
+<div align='center'>
 
-
-<Div align="center">
-
-# Core Focus
-
-| Area | Description |
-|------|-------------|
-| 🧠 Foundation Models | Large-scale language and reasoning models |
-| ⚡ Software Engineering | AI-powered development systems |
-| 🤖 Intelligent Agents | Autonomous multi-agent workflows |
-| 🔬 AI Research | Reasoning, memory, planning |
-| ☁ Infrastructure | High-performance AI platforms |
-| 🌍 Open Source | Tools for the global developer community |
-
-
-
-# Current Ecosystem
-
-<div align="center">
-
-| Platform | Purpose | Status |
-|:---------:|:--------|:------:|
-| 🧠 **Brain** | Advanced reasoning & research models | 🚧 In Development |
-| ❤️ **Heart** | General language intelligence | 🚧 In Development |
-| ⚡ **Shadow** | Software engineering intelligence | 🚧 In Development |
-| 🖐 **Hands** | Autonomous multi-agent execution platform | 🚧 In Development |
-| 💻 **Strings** | AI-native IDE & developer workspace | 🚧 In Development |
-| 🧬 **Labs** | Experimental AI research initiatives | 🔬 Research |
+## About
 
 </div>
 
+**Brægn is an AI research and engineering initiative.** We explore the foundations of intelligent systems: model architecture, reasoning, memory, agentic workflows, and the infrastructure required to build and operate them.
 
+Our work spans foundation-model research and practical software systems. The objective is to develop technology that is capable, reliable, and useful—and to make meaningful parts of that work accessible to the wider developer and research community.
 
-# Research Areas
+> Intelligence Beyond Limits ...
+
+## What we work on
+
+| Area | Focus |
+|---|---|
+| **Foundation models** | Model architectures, training methods, evaluation, and efficient inference |
+| **Reasoning systems** | Planning, structured problem-solving, memory, and multi-step tasks |
+| **AI agents** | Tool use, orchestration, and coordinated task execution |
+| **Software engineering** | Code understanding, generation, debugging, testing, and developer workflows |
+| **AI infrastructure** | Training and inference systems, compute efficiency, and deployment foundations |
+| **Open research** | Reproducible experiments, technical documentation, and community-oriented tools |
+
+## Ecosystem
+
+Brægn's projects are organized around a set of complementary research and engineering directions.
+
+| Project | Direction | Status |
+|---|---|---|
+| **Brain** | Foundation-model research, reasoning, and memory | In development |
+| **Heart** | General-purpose language and conversational intelligence | In development |
+| **Strings** | AI-native IDE and developer workspace | In development |
+| **Labs** | Experimental research, prototypes, and technical investigations | Research |
+
+<sub>Project descriptions represent development goals and areas of investigation; they should not be interpreted as claims of production readiness or completed capabilities.</sub>
+
+## Research directions
+
+- **Model engineering:** architecture design, tokenization, training, fine-tuning, and evaluation.
+- **Reasoning and memory:** planning, retrieval, context management, and multi-step inference.
+- **Agent systems:** reliable tool use, orchestration, and human-directed automation.
+- **Multimodal systems:** methods for working across text, code, documents, and other data types.
+- **Efficient infrastructure:** practical training and inference under real compute constraints.
+- **Reliability and safety:** verification, testing, observability, and responsible deployment.
+
+## Technologies
+
+We work with and explore tools across machine learning, software engineering, and infrastructure. The technologies used by each project may differ.
 
 <div align="center">
-
-| |
-|---|
-| 🧠 Foundation Models |
-| 🤖 AI Agents |
-| ⚡ Software Engineering Intelligence |
-| 🔬 Reasoning Systems |
-| 🧩 Long-Term Memory |
-| 🏗 AI Infrastructure |
-| 🌐 Distributed Intelligence |
-| 📚 Knowledge Systems |
-| 🔒 AI Safety & Reliability |
-| 🚀 Performance Optimization |
-
+  <p><strong>Languages</strong></p>
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,rust,cpp,go&perline=6" alt="Python, TypeScript, JavaScript, Rust, C++, and Go" />
+  <p><strong>Machine Learning</strong></p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&perline=6" alt="PyTorch and TensorFlow" />
+  <p><strong>Web and Backend</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,nodejs,fastapi,django&perline=7" alt="React, Next.js, Tailwind CSS, Vite, Node.js, FastAPI, and Django" />
+  <p><strong>Data and Infrastructure</strong></p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,firebase,supabase,docker,kubernetes,cloudflare,git,github,linux&perline=8" alt="Databases, infrastructure, Git, GitHub, and Linux" />
 </div>
 
+## Open source
 
+We believe useful AI research advances through careful experimentation, clear documentation, and open technical exchange.
 
-# Technology Stack
+Explore the repositories, review the implementation details, report issues, and contribute improvements:
 
 <div align="center">
-
-### Languages
-
-<img src="https://skillicons.ai/icons?i=python,typescript,javascript,rust,cpp,go" />
-
-### AI & Machine Learning
-
-<img src="https://skillicons.ai/icons?i=pytorch,tensorflow" />
-
-### Frontend
-
-<img src="https://skillicons.ai/icons?i=react,nextjs,tailwind,vite" />
-
-### Backend
-
-<img src="https://skillicons.ai/icons?i=nodejs,fastapi,django" />
-
-### Databases
-
-<img src="https://skillicons.ai/icons?i=postgres,mongodb,redis,firebase,supabase" />
-
-### Infrastructure
-
-<img src="https://skillicons.ai/icons?i=docker,kubernetes,cloudflare,github,git" />
-
+  <a href="https://github.com/braegn?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20Brægn%20Repositories-AF6237?style=for-the-badge&logo=github&logoColor=white" alt="Explore Brægn repositories" />
+  </a>
 </div>
 
+## Connect
 
-# Featured Projects
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-## ⚡ Shadow
-
-AI Software Engineering Intelligence
-
-- Code Generation
-- Debugging
-- Architecture
-- Refactoring
-- Testing
-- Deployment
-
-</td>
-
-<td width="50%">
-
-## ❤️ Heart
-
-Language Intelligence Platform
-
-- Conversation
-- Reasoning
-- Writing
-- Translation
-- Knowledge
-- Assistance
-
-</td>
-
-</tr>
-
-<tr>
-
-<td>
-
-## 🧠 Brain
-
-Research Foundation Model
-
-- Long Context
-- Planning
-- Memory
-- AGI Research
-- Scientific Reasoning
-
-</td>
-
-<td>
-
-## 🖐 Hands
-
-Autonomous AI Workforce
-
-- Agent Collaboration
-- Automation
-- Task Execution
-- Research
-- Development
-
-</td>
-
-</tr>
-
-</table>
-
-
-# Mission
-
-> **To build sovereign artificial intelligence that is reliable, transparent, and accessible—empowering developers, researchers, startups, enterprises, and society through world-class AI systems.**
-
-# Contact Brægn
+For research, engineering, and collaboration, connect with Brægn through the channels below.
 
 <div align="center">
-
-### Let's build what comes next.
-
-Brægn is building sovereign artificial intelligence from Pakistan —
-from foundation models and reasoning systems to autonomous agents and developer infrastructure.
-
-<br>
-
+ <p>
 <a href="https://braegn.ai">
-<img src="https://img.shields.io/badge/Website-AF6237?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Brægn Website"/>
+<img src="https://img.shields.io/badge/WEBSITE-AF6237?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/>
 </a>
-
+&nbsp;
 <a href="https://github.com/braegn">
-<img src="https://img.shields.io/badge/GitHub-AF6237?style=for-the-badge&logo=github&logoColor=white" alt="Brægn GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-AF6237?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
+&nbsp;
+<a href="https://huggingface.co/BraegnAI">
+<img src="https://img.shields.io/badge/HUGGING%20FACE-AF6237?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+</a>
+&nbsp;
 <a href="https://www.linkedin.com/company/braegn/">
-<img src="https://img.shields.io/badge/LinkedIn-AF6237?style=for-the-badge&logo=linkedin&logoColor=white" alt="Brægn LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-AF6237?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
+&nbsp;
 <a href="https://x.com/braegn">
-<img src="https://img.shields.io/badge/X-AF6237?style=for-the-badge&logo=x&logoColor=white" alt="Brægn X"/>
+<img src="https://img.shields.io/badge/FOLLOW%20ON%20X-AF6237?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
-
-<br><br>
-
-</div>
-
-
-
-## Connect With Brægn
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🧠 Research
-
-Interested in AI research, foundation models, reasoning, memory, agents, or emerging intelligence systems?
-
-**Research with us.**
-
-<br>
-
-<a href="mailto:research@braegn.ai">[research@braegn.ai](mailto:research@braegn.ai)</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⚡ Engineering
-
-Building AI infrastructure, developer tools, software engineering systems, or open-source technology?
-
-**Build with us.**
-
-<br>
-
-<a href="mailto:engineering@braegn.ai">[engineering@braegn.ai](mailto:engineering@braegn.ai)</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🤝 Collaboration
-
-For partnerships, technical collaboration, research opportunities, or ecosystem initiatives.
-
-**Start a conversation.**
-
-<br>
-
-<a href="mailto:hello@braegn.ai">[hello@braegn.ai](mailto:hello@braegn.ai)</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💼 Careers
-
-Interested in contributing to Brægn as an engineer, researcher, designer, or builder?
-
-**Join the mission.**
-
-<br>
-
-<a href="mailto:careers@braegn.ai">[careers@braegn.ai](mailto:careers@braegn.ai)</a>
-
-</td>
-
-</tr>
-</table>
-
-
-
-## Open Source
-
-Brægn believes that meaningful progress in artificial intelligence should be accelerated through engineering, research, experimentation, and open collaboration.
-
-Explore our repositories, experiment with our projects, open issues, propose improvements, and build alongside us.
-
-<div align="center">
-
-<a href="https://github.com/braegn?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Repositories-AF6237?style=for-the-badge&logo=github&logoColor=white" alt="Explore Brægn repositories"/>
-</a>
+</p>
 
 </div>
 
-
-
-## Find Us
-
 <div align="center">
-
-🇵🇰 **Pakistan**
-
-**Building from Pakistan.
-Engineering for the world.**
-
-</div>
-
-
-
-## Contact Protocol
-
-```text
-┌──────────────────────────────────────────────────────────┐
-│                    CONTACT BRÆGN                         │
-├──────────────────────────────────────────────────────────┤
-│                                                          │
-│   RESEARCH       →  research@braegn.ai                  │
-│   ENGINEERING    →  engineering@braegn.ai               │
-│   COLLABORATION  →  hello@braegn.ai                     │
-│   CAREERS        →  careers@braegn.ai                   │
-│                                                          │
-│   GITHUB         →  github.com/braegn                    │
-│   WEBSITE        →  braegn.ai                           │
-│                                                          │
-└──────────────────────────────────────────────────────────┘
-```
-
-
-<div align="center">
-
-### Have an idea?
-
-**Don't just talk about it. Build it.**
-
-<br>
-
-`RESEARCH` · `ENGINEER` · `VERIFY` · `SHIP`
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=AF6237&height=120&section=footer" width="100%" alt="Brægn footer"/>
-
-<br>
-
-**Brægn**
-
-*Sovereignty First. Verified Before Shipped. Foundation Before Scale.*
-
+  <br />
+  <strong>Building from Pakistan. Engineering for the world.</strong>
+  <br /><br />
+  <code>RESEARCH</code> · <code>ENGINEER</code> · <code>VERIFY</code> · <code>SHIP</code>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=AF6237&height=100&section=footer" width="100%" alt="Brægn footer" />
+  <strong>Brægn</strong>
+  <br />
+  <sub>Intelligence Beyond Limits ...</sub>
 </div>
